@@ -5,6 +5,7 @@ Static site published with GitHub Pages at <https://wingbalance.github.io/>.
 - `/terms/` — Terms of Use
 - `/privacy/` — Privacy Policy
 - `/support/` — Support (email: wingbalance.app@icloud.com; GitHub Issues as secondary)
+- `/guides/` — Weight & balance guides for common training aircraft (e.g. `/guides/cessna-172/`)
 
 - `/app/version.json` — version policy read by the app at launch (`minimumSupportedVersion`,
   `recommendedVersion`, `updateURL`). The App Store ID in `updateURL` is a placeholder until the
